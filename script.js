@@ -2,6 +2,21 @@ const translations = {
   en: {
     heroTitle: "Exploring the Secrets of the Cosmos: Latest NASA Discoveries",
     heroSubtitle: "OFFICIAL NASA MISSIONS, DEEP SPACE TELESCOPES & PLANETARY EXPEDITIONS",
+    card1Tag: "HUMAN SPACEFLIGHT",
+    card1Title: "Artemis III",
+    card1Cta: "EXPLORE ARTEMIS →",
+    card2Tag: "ASTROPHYSICS",
+    card2Title: "JWST Deep Field",
+    card2Cta: "EXPLORE DATA →",
+    card3Tag: "OCEAN WORLDS",
+    card3Title: "Europa Clipper",
+    card3Cta: "EXPLORE OCEAN MOON →",
+    card4Tag: "MARS EXPLORATION",
+    card4Title: "Perseverance",
+    card4Cta: "EXPLORE MARS →",
+    card5Tag: "OUTER PLANETS",
+    card5Title: "Dragonfly Titan",
+    card5Cta: "EXPLORE TITAN →",
     introBadge: "NASA BREAKTHROUGH DISCOVERY",
     section1Title: "Webb Telescope Detects Atmosphere & Water Compounds on Exoplanet K2-18b",
     intro: "NASA's James Webb Space Telescope spectroscopic observation of exoplanet K2-18b, a sub-Neptune world 120 light-years away, revealed carbon-bearing molecules including methane and carbon dioxide in its atmosphere, expanding our understanding of habitable ocean worlds.",
@@ -14,11 +29,13 @@ const translations = {
     catEarth: "EARTH SCIENCE",
     catTech: "SPACE TECH",
     catAeronautics: "AERONAUTICS",
-    section2Title: "Searching for life across ocean worlds",
+    section2Title1: "Searching for life",
+    section2Title2: "across ocean worlds",
     section1P2: "NASA’s robotic exploration fleet is targeting the solar system's ocean worlds. Europa Clipper is traveling 1.8 billion miles to Jupiter’s moon Europa to determine if its subsurface liquid ocean possesses chemical ingredients suitable for microbial life.",
     section3P1: "On Mars, the Perseverance rover continues collecting drill cores in Jezero Crater’s ancient river delta. Samples sealed in ultra-pure titanium tubes will be returned to Earth via the joint NASA-ESA Mars Sample Return campaign to search for ancient biosignatures.",
     fact: '"By exploring Europa, Titan, and Mars, NASA is seeking to answer humanity\'s most fundamental question: Are we alone in the universe?"',
-    section3P2: "The Artemis campaign will establish sustainable human presence on the Moon, serving as a proving ground for future crewed missions to Mars. Through the Space Launch System (SLS) rocket and Orion spacecraft, NASA is pioneering a new era of deep space exploration.",
+    section3P2_mark: "The Artemis campaign will establish sustainable human presence on the Moon",
+    section3P2_text: ", serving as a proving ground for future crewed missions to Mars. Through the Space Launch System (SLS) rocket and Orion spacecraft, NASA is pioneering a new era of deep space exploration.",
     story1Title: "Artemis II Crew Prepares for Lunar Orbital Mission",
     story1Desc: "Four astronauts complete high-fidelity Orion simulator tests at Johnson Space Center ahead of 10-day flight around the Moon.",
     story2Title: "PACE Satellite Returns First Hyperspectral Ocean Images",
@@ -45,6 +62,21 @@ const translations = {
   hi: {
     heroTitle: "ब्रह्मांड के रहस्यों की खोज: नासा की नवीनतम खोजें",
     heroSubtitle: "आधिकारिक नासा मिशन, गहरे अंतरिक्ष दूरबीन और ग्रहीय अभियान",
+    card1Tag: "मानव अंतरिक्ष उड़ान",
+    card1Title: "आर्टेमिस III",
+    card1Cta: "आर्टेमिस अन्वेषण →",
+    card2Tag: "खगोल भौतिकी",
+    card2Title: "JWST डीप फील्ड",
+    card2Cta: "डेटा अन्वेषण →",
+    card3Tag: "महासागरीय दुनिया",
+    card3Title: "यूरोपा क्लिपर",
+    card3Cta: "महासागरीय चंद्रमा अन्वेषण →",
+    card4Tag: "मंगल अन्वेषण",
+    card4Title: "पर्सवेरेंस",
+    card4Cta: "मंगल अन्वेषण →",
+    card5Tag: "बाहरी ग्रह",
+    card5Title: "ड्रैगनफ्लाई टाइटन",
+    card5Cta: "टाइटन अन्वेषण →",
     introBadge: "नासा की क्रांतिकारी खोज",
     section1Title: "वेब टेलीस्कोप ने एक्सोप्लैनेट K2-18b के वायुमंडल में जल और कार्बन यौगिकों का पता लगाया",
     intro: "120 प्रकाश वर्ष दूर स्थित उप-नेपच्यून ग्रह K2-18b के नासा के जेम्स वेब स्पेस टेलीस्कोप स्पेक्ट्रोस्कोपिक अवलोकन ने इसके वायुमंडल में मीथेन और कार्बन डाइऑक्साइड सहित कार्बन युक्त अणुओं का खुलासा किया।",
@@ -57,11 +89,13 @@ const translations = {
     catEarth: "पृथ्वी विज्ञान",
     catTech: "अंतरिक्ष तकनीक",
     catAeronautics: "एरोनॉटिक्स",
-    section2Title: "महासागरीय दुनिया में जीवन की खोज",
+    section2Title1: "महासागरीय दुनिया में",
+    section2Title2: "जीवन की खोज",
     section1P2: "नासा का रोबोटिक अन्वेषण बेड़ा सौर मंडल के महासागरीय दुनिया को लक्षित कर रहा है। यूरोपा क्लिपर बृहस्पति के चंद्रमा यूरोपा की 1.8 अरब मील की यात्रा कर रहा है ताकि यह निर्धारित किया जा सके कि क्या इसका उप-सतह तरल महासागर सूक्ष्मजीव जीवन के लिए उपयुक्त है।",
     section3P1: "मंगल ग्रह पर, पर्सवेरेंस रोवर जेज़ेरो क्रेटर के प्राचीन नदी डेल्टा में ड्रिल कोर एकत्र करना जारी रखता है। शुद्ध टाइटेनियम ट्यूबों में सील किए गए नमूनों को प्राचीन बायोसिग्नेचर की खोज के लिए संयुक्त नासा-ईएसए मंगल नमूना वापसी अभियान के माध्यम से पृथ्वी पर वापस लाया जाएगा।",
     fact: '"यूरोपा, टाइटन और मंगल का अन्वेषण करके, नासा मानवता के सबसे मौलिक प्रश्न का उत्तर देने की कोशिश कर रहा है: क्या हम ब्रह्मांड में अकेले हैं?"',
-    section3P2: "आर्टेमिस अभियान चंद्रमा पर स्थायी मानव उपस्थिति स्थापित करेगा, जो मंगल ग्रह पर भविष्य के मानव मिशनों के लिए एक परीक्षण आधार के रूप में कार्य करेगा। अंतरिक्ष प्रक्षेपण प्रणाली (एसएलएस) रॉकेट और ओरियन अंतरिक्ष यान के माध्यम से, नासा गहरे अंतरिक्ष अन्वेषण के एक नए युग का नेतृत्व कर रहा है।",
+    section3P2_mark: "आर्टेमिस अभियान चंद्रमा पर स्थायी मानव उपस्थिति स्थापित करेगा",
+    section3P2_text: ", जो मंगल ग्रह पर भविष्य के मानव मिशनों के लिए एक परीक्षण आधार के रूप में कार्य करेगा। अंतरिक्ष प्रक्षेपण प्रणाली (एसएलएस) रॉकेट और ओरियन अंतरिक्ष यान के माध्यम से, नासा गहरे अंतरिक्ष अन्वेषण के एक नए युग का नेतृत्व कर रहा है।",
     story1Title: "आर्टेमिस II क्रू चंद्र कक्षीय मिशन की तैयारी कर रहा है",
     story1Desc: "चार अंतरिक्ष यात्री चंद्रमा के चारों ओर 10 दिवसीय उड़ान से पहले जॉनसन स्पेस सेंटर में उच्च निष्ठा ओरियन सिम्युलेटर परीक्षण पूरा करते हैं।",
     story2Title: "पेस उपग्रह ने पहली हाइपरस्पेक्ट्रल महासागर छवियां प्रदान कीं",
@@ -88,6 +122,21 @@ const translations = {
   as: {
     heroTitle: "মহাজগতৰ ৰহস্যৰ সন্ধান: নাছাৰ শেহতীয়া আৱিষ্কাৰসমূহ",
     heroSubtitle: "আৰ্থিকভাৱে অনুমোদিত নাছা অভিযান, গভীৰ মহাকাশ দূৰবীক্ষণ আৰু গ্ৰহ সংক্ৰান্তিয় অভিযান",
+    card1Tag: "মানৱ মহাকাশযাত্ৰা",
+    card1Title: "আৰ্টেমিছ III",
+    card1Cta: "আৰ্টেমিছ অন্বেষণ →",
+    card2Tag: "জ্যোতিৰ்பদাৰ্থবিজ্ঞান",
+    card2Title: "JWST ডিপ ফিল্ড",
+    card2Cta: "তথ্য অন্বেষণ →",
+    card3Tag: "মহাসাগৰীয় জগত",
+    card3Title: "ইউৰোপা ক্লিপাৰ",
+    card3Cta: "মহাসাগৰীয় চন্দ্ৰ অন্বেষণ →",
+    card4Tag: "মংগল অন্বেষণ",
+    card4Title: "পাৰ্চিভাৰেন্স",
+    card4Cta: "মংগল অন্বেষণ →",
+    card5Tag: "বাহিৰৰ গ্ৰহ",
+    card5Title: "ড্ৰেগনফ্লাই টাইটান",
+    card5Cta: "টাইটান অন্বেষণ →",
     introBadge: "নাছাৰ যুগান্তকাৰী আৱিষ্কাৰ",
     section1Title: "ৱেব টেলিস্কোপে বহিঃগ্ৰহ K2-18b ৰ বায়ুমণ্ডলত পানী আৰু কাৰ্বন যৌগ চিনাক্ত কৰিছে",
     intro: "১২০ আলোকবৰ্ষ দূৰত অৱস্থিত উপ-নেপচুন গ্ৰহ K2-18b ৰ নাছাৰ জেৰ্মছ ৱেব স্পেচ টেলিস্কোপৰ নিৰীক্ষণে ইয়াৰ বায়ুমণ্ডলত মিথেন আৰু কাৰ্বন ডাই অক্সাইডকে ধৰি কাৰ্বনযুক্ত অণুৰ উপস্থিতি প্ৰকাশ কৰিছে।",
@@ -100,11 +149,13 @@ const translations = {
     catEarth: "পৃথিৱী বিজ্ঞান",
     catTech: "মহাকাশ প্ৰযুক্তি",
     catAeronautics: "এৰোনটিক্স",
-    section2Title: "মহাসাগৰীয় জগতসমূহত জীৱনৰ সন্ধান",
+    section2Title1: "মহাসাগৰীয় জগতসমূহত",
+    section2Title2: "জীৱনৰ সন্ধান",
     section1P2: "নাছাৰ ৰবটিক অন্বেষণ দলে সৌৰজগতৰ মহাসাগৰীয় গ্ৰহসমূহক লক্ষ্য কৰি লৈছে। ইউৰোপা ক্লিপাৰে বৃহস্পতিৰ উপগ্ৰহ ইউৰোপালৈ ১.৮ বিলিয়ন মাইল যাত্ৰা কৰিছে যাতে ইয়াৰ ভূগৰ্ভস্থ পানী অনুজীৱৰ বাবে উপযুক্ত হয় নে নহয় নিৰ্ধাৰণ কৰিব পৰা যায়।",
     section3P1: "মংগল গ্ৰহৰ জেজেৰো ক্ৰেটাৰৰ প্ৰাচীন নদী উপত্যকাত পাৰ্চিভাৰেন্স ৰভাৰে নমুনা সংগ্ৰহ অব্যাহত ৰাখিছে। প্ৰাচীন জীৱৰ সন্ধানৰ বাবে নাছা-ইএছএ যুটীয়া অভিযানৰ জৰিয়তে এই নমুনা পৃথিৱীলৈ অনা হ’ব।",
     fact: '"ইউৰোপা, টাইটান আৰু মংগল অন্বেষণ কৰি নাছাই মানৱজাতিৰ আটাইতকৈ মৌলিক প্ৰশ্নৰ উত্তৰ দিবলৈ চেষ্টা কৰিছে: আমি মহাবিশ্বত অকলশৰীয়া নেকি?"',
-    section3P2: "আৰ্টেমিছ অভিযানে চন্দ্ৰত স্থায়ী মানৱ উপস্থিতি স্থাপন কৰিব, যিয়ে মংগল গ্ৰহলৈ ভৱিষ্যতৰ অভিযানৰ বাবে এক ভেটি হিচাপে কাম কৰিব। এচএলএচ ৰকেট আৰু অৰিয়ন মহাকাশযানৰ জৰিয়তে নাছাই মহাকাশ অন্বেষণৰ নতুন যুগৰ নেতৃত্ব দিছে।",
+    section3P2_mark: "আৰ্টেমিছ অভিযানে চন্দ্ৰত স্থায়ী মানৱ উপস্থিতি স্থাপন কৰিব",
+    section3P2_text: ", যিয়ে মংগল গ্ৰহলৈ ভৱিষ্যতৰ অভিযানৰ বাবে এক ভেটি হিচাপে কাম কৰিব। এচএলএচ ৰকেট আৰু অৰিয়ন মহাকাশযানৰ জৰিয়তে নাছাই মহাকাশ অন্বেষণৰ নতুন যুগৰ নেতৃত্ব দিছে।",
     story1Title: "আৰ্টেমিছ II ক্ৰু চন্দ্ৰৰ কক্ষপথীয় অভিযানৰ বাবে প্ৰস্তুত হৈছে",
     story1Desc: "চাৰিগৰাকী মহাকাশচাৰীয়ে চন্দ্ৰৰ চাৰিওফালে ১০ দিনীয়া উৰণৰ পূৰ্বে জনছন স্পেচ চেণ্টাৰত প্ৰশিক্ষণ সম্পূৰ্ণ কৰে।",
     story2Title: "পেচ উপগ্ৰহই প্ৰথম হাইপাৰস্পেকট্ৰেল মহাসাগৰৰ ছবি প্ৰদান কৰিছে",
@@ -131,6 +182,21 @@ const translations = {
   ar: {
     heroTitle: "استكشاف أسرار الكون: أحدث اكتشافات ناسا الفضائية",
     heroSubtitle: "مهام ناسا الرسمية، تلسكوبات الفضاء العميق والبعثات الكوكبية",
+    card1Tag: "رحلات الفضاء المأهولة",
+    card1Title: "أرتميس 3",
+    card1Cta: "استكشف أرتميس ←",
+    card2Tag: "الفيزياء الفلكية",
+    card2Title: "حقل ويب العميق",
+    card2Cta: "استكشف البيانات ←",
+    card3Tag: "عوالم المحيطات",
+    card3Title: "أوروبا كليبر",
+    card3Cta: "استكشف قمر المحيط ←",
+    card4Tag: "استكشاف المريخ",
+    card4Title: "برسفيرنس",
+    card4Cta: "استكشف المريخ ←",
+    card5Tag: "الكواكب الخارجية",
+    card5Title: "دراغون فلاي تيتان",
+    card5Cta: "استكشف تيتان ←",
     introBadge: "اكتشاف علمي ثوري من ناسا",
     section1Title: "تلسكوب ويب يكتشف الغلاف الجوي ومركبات المياه على كوكب K2-18b",
     intro: "كشفت الملاحظات الطيفية لتلسكوب جيمس ويب الفضائي التابع لناسا عن وجود جزيئات كربونية بما في ذلك الميثان وثاني أكسيد الكربون في الغلاف الجوي للكوكب K2-18b الواقع على بعد 120 سنة ضوئية.",
@@ -143,11 +209,13 @@ const translations = {
     catEarth: "علوم الأرض",
     catTech: "تكنولوجيا الفضاء",
     catAeronautics: "الطيران",
-    section2Title: "البحث عن الحياة عبر العوالم المحيطية",
+    section2Title1: "البحث عن الحياة",
+    section2Title2: "عبر العوالم المحيطية",
     section1P2: "تستهدف أسطول ناسا للاستكشاف الروبوتي العوالم المحيطية في النظام الشمسي. تسافر مركبة أوروبا كليبر مسافة 1.8 مليار ميل إلى قمر المشتري أوروبا لتحديد ما إذا كان محيطها السائل تحت السطحي يمتلك المقومات المناسبة للحياة.",
     section3P1: "على المريخ، تواصل مركبة برسفيرنس جمع عينات الصخور في دلتا نهر فوهة جيزيرو. وسيتم إعادة العينات المختومة في أنابيب التيتانيوم النقي إلى الأرض عبر حملة مشتركة بين ناسا ووكالة الفضاء الأوروبية للبحث عن آثار الحياة القديمة.",
     fact: '"من خلال استكشاف أوروبا وتيتان والمريخ، تسعى ناسا للإجابة على السؤال الأكثر أهمية للبشرية: هل نحن وحدنا في هذا الكون؟"',
-    section3P2: "ستعمل برنامج أرتميس على إقامة حضور بشري مستدام على القمر، ليكون بمثابة حقل تجارب للمهام المأهولة المستقبلية إلى المريخ. ومن خلال صاروخ SLS ومركبة أوريون، تقود ناسا عصرًا جديدًا لاستكشاف الفضاء العميق.",
+    section3P2_mark: "ستعمل برنامج أرتميس على إقامة حضور بشري مستدام على القمر",
+    section3P2_text: "، ليكون بمثابة حقل تجارب للمهام المأهولة المستقبلية إلى المريخ. ومن خلال صاروخ SLS ومركبة أوريون، تقود ناسا عصرًا جديدًا لاستكشاف الفضاء العميق.",
     story1Title: "طاقم أرتميس 2 يستعد لمهمة الدوران حول القمر",
     story1Desc: "أكمل أربعة رواد فضاء اختبارات محاكاة مركبة أوريون عالية الدقة في مركز جونسون الفضائي قبل رحلتهم التي تستغرق 10 أيام حول القمر.",
     story2Title: "القمر الصناعي PACE يلتقط أول الصور فائقة الطيف للمحيطات",
@@ -226,12 +294,19 @@ function applyTheme(theme) {
 }
 
 // Drawer Toggle Logic
+let previousActiveElement = null;
+
 function openDrawer() {
   if (!navDrawer) return;
+  previousActiveElement = document.activeElement;
   navDrawer.classList.add("active");
   navDrawer.setAttribute("aria-hidden", "false");
   if (menuOpenBtn) menuOpenBtn.setAttribute("aria-expanded", "true");
   document.body.style.overflow = "hidden";
+
+  if (drawerCloseBtn) {
+    setTimeout(() => drawerCloseBtn.focus(), 100);
+  }
 }
 
 function closeDrawer() {
@@ -240,6 +315,10 @@ function closeDrawer() {
   navDrawer.setAttribute("aria-hidden", "true");
   if (menuOpenBtn) menuOpenBtn.setAttribute("aria-expanded", "false");
   document.body.style.overflow = "";
+
+  if (previousActiveElement) {
+    previousActiveElement.focus();
+  }
 }
 
 if (menuOpenBtn) menuOpenBtn.addEventListener("click", openDrawer);
@@ -271,12 +350,23 @@ function updateActiveCard(index) {
   cards.forEach((card, i) => {
     card.classList.toggle("featured", i === activeIndex);
   });
+
+  const indicators = document.querySelectorAll(".carousel-indicators .indicator");
+  indicators.forEach((dot, i) => {
+    dot.classList.toggle("active", i === activeIndex);
+  });
   
-  currentShift = (2 - activeIndex) * cardWidth;
+  // Handle RTL direction multiplier
+  const isRTL = document.documentElement.dir === "rtl";
+  const multiplier = isRTL ? -1 : 1;
+  currentShift = (2 - activeIndex) * cardWidth * multiplier;
   if (carouselTrack && window.innerWidth > 768) {
     carouselTrack.style.transform = `translateX(${currentShift}px)`;
   }
 }
+
+// Initial Call to set up indicators and transform if needed
+updateActiveCard(activeIndex);
 
 if (carouselTrack && carouselPrev && carouselNext) {
   carouselNext.addEventListener("click", () => {
@@ -306,9 +396,12 @@ if (carouselTrack && carouselPrev && carouselNext) {
   }, { passive: true });
 
   carouselTrack.addEventListener("touchend", () => {
-    if (dist < -40) {
+    const isRTL = document.documentElement.dir === "rtl";
+    const dirMultiplier = isRTL ? -1 : 1;
+
+    if (dist * dirMultiplier < -40) {
       updateActiveCard(activeIndex + 1);
-    } else if (dist > 40) {
+    } else if (dist * dirMultiplier > 40) {
       updateActiveCard(activeIndex - 1);
     }
     dist = 0;
@@ -334,6 +427,10 @@ if (carouselTrack && carouselPrev && carouselNext) {
         activeIndex = closestIdx;
         cards.forEach((card, i) => {
           card.classList.toggle("featured", i === activeIndex);
+        });
+        const indicators = document.querySelectorAll(".carousel-indicators .indicator");
+        indicators.forEach((dot, i) => {
+          dot.classList.toggle("active", i === activeIndex);
         });
       }
     }

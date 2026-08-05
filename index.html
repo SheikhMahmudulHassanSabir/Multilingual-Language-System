@@ -22,17 +22,17 @@
     </div>
     <div class="drawer-content">
       <ul class="drawer-links">
-        <li class="drawer-link-item"><a href="#explore" class="drawer-link"><span class="drawer-tag">01</span>
+        <li class="drawer-link-item"><a href="#missions" class="drawer-link"><span class="drawer-tag">01</span>
             MISSIONS</a></li>
-        <li class="drawer-link-item"><a href="#explore" class="drawer-link"><span class="drawer-tag">02</span> JWST
+        <li class="drawer-link-item"><a href="#jwst" class="drawer-link"><span class="drawer-tag">02</span> JWST
             DISCOVERIES</a></li>
-        <li class="drawer-link-item"><a href="#explore" class="drawer-link"><span class="drawer-tag">03</span> SOLAR
+        <li class="drawer-link-item"><a href="#solar-system" class="drawer-link"><span class="drawer-tag">03</span> SOLAR
             SYSTEM</a></li>
-        <li class="drawer-link-item"><a href="#explore" class="drawer-link"><span class="drawer-tag">04</span> EARTH
+        <li class="drawer-link-item"><a href="#earth-science" class="drawer-link"><span class="drawer-tag">04</span> EARTH
             SCIENCE</a></li>
-        <li class="drawer-link-item"><a href="#explore" class="drawer-link"><span class="drawer-tag">05</span> SPACE
+        <li class="drawer-link-item"><a href="#space-tech" class="drawer-link"><span class="drawer-tag">05</span> SPACE
             TECH</a></li>
-        <li class="drawer-link-item"><a href="#explore" class="drawer-link"><span class="drawer-tag">06</span>
+        <li class="drawer-link-item"><a href="#aeronautics" class="drawer-link"><span class="drawer-tag">06</span>
             AERONAUTICS</a></li>
       </ul>
       <div class="drawer-footer">
@@ -52,7 +52,7 @@
       <div class="header-right">
         <div class="header-controls">
           <label class="language-control">
-            <!-- <span class="sr-only">Language</span> -->
+            <span class="sr-only">Language</span>
             <select id="languageSelect" aria-label="Select Language">
               <option value="en">English</option>
               <option value="hi">हिन्दी</option>
@@ -75,7 +75,7 @@
 
   <main>
     <!-- HERO SECTION -->
-    <section class="hero-section">
+    <section class="hero-section" id="missions">
       <div class="site-container">
         <div class="hero-header fade-in-up">
           <div class="hero-accent-line"></div>
@@ -95,9 +95,9 @@
                 alt="Artemis Moon Mission" loading="lazy"
                 onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80';">
               <div class="card-overlay">
-                <span class="card-tag">HUMAN SPACEFLIGHT</span>
-                <h3 class="card-title">Artemis III</h3>
-                <button class="card-cta-btn">EXPLORE ARTEMIS &rarr;</button>
+                <span class="card-tag" data-i18n="card1Tag">HUMAN SPACEFLIGHT</span>
+                <h2 class="card-title" data-i18n="card1Title">Artemis III</h2>
+                <button class="card-cta-btn" data-i18n="card1Cta">EXPLORE ARTEMIS &rarr;</button>
               </div>
             </div>
 
@@ -107,9 +107,9 @@
                 alt="James Webb Space Telescope Deep Field" loading="lazy"
                 onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=800&q=80';">
               <div class="card-overlay">
-                <span class="card-tag">ASTROPHYSICS</span>
-                <h3 class="card-title">JWST Deep Field</h3>
-                <button class="card-cta-btn">EXPLORE DATA &rarr;</button>
+                <span class="card-tag" data-i18n="card2Tag">ASTROPHYSICS</span>
+                <h2 class="card-title" data-i18n="card2Title">JWST Deep Field</h2>
+                <button class="card-cta-btn" data-i18n="card2Cta">EXPLORE DATA &rarr;</button>
               </div>
             </div>
 
@@ -119,9 +119,9 @@
                 alt="Europa Clipper Ocean Moon" loading="lazy"
                 onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80';">
               <div class="card-overlay">
-                <span class="card-tag">OCEAN WORLDS</span>
-                <h3 class="card-title">Europa Clipper</h3>
-                <button class="card-cta-btn">EXPLORE OCEAN MOON &rarr;</button>
+                <span class="card-tag" data-i18n="card3Tag">OCEAN WORLDS</span>
+                <h2 class="card-title" data-i18n="card3Title">Europa Clipper</h2>
+                <button class="card-cta-btn" data-i18n="card3Cta">EXPLORE OCEAN MOON &rarr;</button>
               </div>
             </div>
 
@@ -131,9 +131,9 @@
                 alt="Mars Perseverance Rover" loading="lazy"
                 onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80';">
               <div class="card-overlay">
-                <span class="card-tag">MARS EXPLORATION</span>
-                <h3 class="card-title">Perseverance</h3>
-                <button class="card-cta-btn">EXPLORE MARS &rarr;</button>
+                <span class="card-tag" data-i18n="card4Tag">MARS EXPLORATION</span>
+                <h2 class="card-title" data-i18n="card4Title">Perseverance</h2>
+                <button class="card-cta-btn" data-i18n="card4Cta">EXPLORE MARS &rarr;</button>
               </div>
             </div>
 
@@ -143,20 +143,29 @@
                 alt="Dragonfly Saturn Titan Expedition" loading="lazy"
                 onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80';">
               <div class="card-overlay">
-                <span class="card-tag">OUTER PLANETS</span>
-                <h3 class="card-title">Dragonfly Titan</h3>
-                <button class="card-cta-btn">EXPLORE TITAN &rarr;</button>
+                <span class="card-tag" data-i18n="card5Tag">OUTER PLANETS</span>
+                <h2 class="card-title" data-i18n="card5Title">Dragonfly Titan</h2>
+                <button class="card-cta-btn" data-i18n="card5Cta">EXPLORE TITAN &rarr;</button>
               </div>
             </div>
           </div>
 
           <button class="carousel-nav-btn next" id="carouselNext" aria-label="Next card">&rsaquo;</button>
+
+          <!-- MOBILE CAROUSEL INDICATORS -->
+          <div class="carousel-indicators" aria-hidden="true">
+            <span class="indicator"></span>
+            <span class="indicator"></span>
+            <span class="indicator active"></span>
+            <span class="indicator"></span>
+            <span class="indicator"></span>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- FEATURED ARTICLE INTRO (2-COLUMN EDITORIAL) -->
-    <section class="featured-article-section">
+    <section class="featured-article-section" id="jwst">
       <div class="site-container">
         <div class="article-intro-grid fade-in-up">
           <div class="article-intro-left">
@@ -180,7 +189,8 @@
             <div class="author-block">
               <img class="author-avatar"
                 src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80"
-                alt="Dr. Jane Rigby">
+                alt="Dr. Jane Rigby"
+                onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=200&q=80';">
               <div class="author-meta">
                 <span class="author-name">DR. JANE RIGBY</span>
                 <span class="author-date" data-i18n="authorDate">JWST SENIOR PROJECT SCIENTIST • NASA GSFC</span>
@@ -197,7 +207,7 @@
     <nav class="category-nav-bar">
       <div class="site-container">
         <div class="category-nav-inner">
-          <a href="#" class="category-item active">
+          <a href="#missions" class="category-item active">
             <svg viewBox="0 0 24 24">
               <path
                 d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.71.79-1.81.2-2.55l-3.2-3.2c-.74-.59-1.84-.51-2.55.2z" />
@@ -206,7 +216,7 @@
             </svg>
             <span data-i18n="catMissions">MISSIONS</span>
           </a>
-          <a href="#" class="category-item">
+          <a href="#jwst" class="category-item">
             <svg viewBox="0 0 24 24">
               <circle cx="12" cy="12" r="10" />
               <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
@@ -214,27 +224,27 @@
             </svg>
             <span data-i18n="catJWST">JWST DISCOVERIES</span>
           </a>
-          <a href="#" class="category-item">
+          <a href="#solar-system" class="category-item">
             <svg viewBox="0 0 24 24">
               <circle cx="12" cy="12" r="9" />
               <ellipse cx="12" cy="12" rx="11" ry="4" transform="rotate(-30 12 12)" />
             </svg>
             <span data-i18n="catSolarSystem">SOLAR SYSTEM</span>
           </a>
-          <a href="#" class="category-item">
+          <a href="#earth-science" class="category-item">
             <svg viewBox="0 0 24 24">
               <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
             </svg>
             <span data-i18n="catEarth">EARTH SCIENCE</span>
           </a>
-          <a href="#" class="category-item">
+          <a href="#space-tech" class="category-item">
             <svg viewBox="0 0 24 24">
               <polygon
                 points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
             </svg>
             <span data-i18n="catTech">SPACE TECH</span>
           </a>
-          <a href="#" class="category-item">
+          <a href="#aeronautics" class="category-item">
             <svg viewBox="0 0 24 24">
               <path
                 d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.7 5.2c.3.4.8.5 1.3.3l.5-.3c.4-.2.6-.6.5-1.1z" />
@@ -246,14 +256,14 @@
     </nav>
 
     <!-- MAIN ARTICLE & ASYMMETRIC COLLAGE -->
-    <section class="main-article-section" id="explore">
+    <section class="main-article-section" id="solar-system">
       <div class="site-container">
         <div class="asymmetric-article-grid fade-in-up">
           <!-- LEFT COLUMN EDITORIAL CONTENT -->
           <div class="article-main-content">
             <div class="headline-wrapper">
               <div class="yellow-highlight-box"></div>
-              <h2 class="large-article-headline" data-i18n="section2Title">Searching for life<br>across ocean worlds
+              <h2 class="large-article-headline"><span data-i18n="section2Title1">Searching for life</span><br><span data-i18n="section2Title2">across ocean worlds</span>
               </h2>
             </div>
 
@@ -275,10 +285,10 @@
                 Are we alone in the universe?"
               </div>
 
-              <p data-i18n="section3P2">
-                <mark class="highlight-yellow">The Artemis campaign will establish sustainable human presence on the
-                  Moon</mark>, serving as a proving ground for future crewed missions to Mars. Through the Space Launch
-                System (SLS) rocket and Orion spacecraft, NASA is pioneering a new era of deep space exploration.
+              <p>
+                <mark class="highlight-yellow" data-i18n="section3P2_mark">The Artemis campaign will establish sustainable human presence on the
+                  Moon</mark><span data-i18n="section3P2_text">, serving as a proving ground for future crewed missions to Mars. Through the Space Launch
+                System (SLS) rocket and Orion spacecraft, NASA is pioneering a new era of deep space exploration.</span>
               </p>
             </div>
           </div>
@@ -287,15 +297,18 @@
           <div class="asymmetric-image-collage">
             <div class="collage-img-box collage-img-1">
               <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=800&q=80"
-                alt="NASA James Webb Deep Space Nebula" loading="lazy">
+                alt="NASA James Webb Deep Space Nebula" loading="lazy"
+                onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80';">
             </div>
             <div class="collage-img-box collage-img-2">
               <img src="https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=600&q=80"
-                alt="NASA SLS Rocket Launch" loading="lazy">
+                alt="NASA SLS Rocket Launch" loading="lazy"
+                onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80';">
             </div>
             <div class="collage-img-box collage-img-3">
               <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=600&q=80"
-                alt="Astronaut Spacewalk on ISS" loading="lazy">
+                alt="Astronaut Spacewalk on ISS" loading="lazy"
+                onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80';">
             </div>
           </div>
         </div>
@@ -303,7 +316,7 @@
     </section>
 
     <!-- EDITORIAL STORIES & BLACK RELATED PANEL -->
-    <section class="stories-and-panel-section">
+    <section class="stories-and-panel-section" id="earth-science">
       <div class="site-container">
         <div class="stories-panel-grid fade-in-up">
           <!-- DUAL STORY PREVIEW CARDS -->
@@ -312,7 +325,8 @@
             <article class="story-card">
               <div class="story-img-wrap">
                 <img src="https://images.unsplash.com/photo-1541185933-ef5d8ed016c2?auto=format&fit=crop&w=800&q=80"
-                  alt="Artemis Astronaut Crew Training" loading="lazy">
+                  alt="Artemis Astronaut Crew Training" loading="lazy"
+                  onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80';">
               </div>
               <div class="story-card-body">
                 <h3 class="story-card-title" data-i18n="story1Title">Artemis II Crew Prepares for Lunar Orbital Mission
@@ -344,7 +358,8 @@
             <article class="story-card">
               <div class="story-img-wrap">
                 <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80"
-                  alt="NASA Earth Ocean PACE Observatory" loading="lazy">
+                  alt="NASA Earth Ocean PACE Observatory" loading="lazy"
+                  onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80';">
               </div>
               <div class="story-card-body">
                 <h3 class="story-card-title" data-i18n="story2Title">PACE Satellite Returns First Hyperspectral Ocean
@@ -433,7 +448,7 @@
         </div>
 
         <!-- Col 3: Resources -->
-        <div>
+        <div id="space-tech">
           <h4 class="footer-col-title" data-i18n="footCol2">RESOURCES</h4>
           <ul class="footer-links">
             <li><a href="#" data-i18n="linkReview">NASA Image Gallery</a></li>
@@ -444,7 +459,7 @@
         </div>
 
         <!-- Col 4: Address -->
-        <div>
+        <div id="aeronautics">
           <h4 class="footer-col-title" data-i18n="footCol3">HEADQUARTERS</h4>
           <p class="footer-desc">
             NASA Headquarters<br>
