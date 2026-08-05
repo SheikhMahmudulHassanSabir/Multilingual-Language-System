@@ -1,0 +1,489 @@
+diff --git a/index.html b/index.html
+index 1e1b12b..3b3b3b3 100644
+--- a/index.html
++++ b/index.html
+@@ -22,17 +22,17 @@
+     </div>
+     <div class="drawer-content">
+       <ul class="drawer-links">
+-        <li class="drawer-link-item"><a href="#explore" class="drawer-link"><span class="drawer-tag">01</span>
++        <li class="drawer-link-item"><a href="#missions" class="drawer-link"><span class="drawer-tag">01</span>
+             MISSIONS</a></li>
+-        <li class="drawer-link-item"><a href="#explore" class="drawer-link"><span class="drawer-tag">02</span> JWST
++        <li class="drawer-link-item"><a href="#jwst" class="drawer-link"><span class="drawer-tag">02</span> JWST
+             DISCOVERIES</a></li>
+-        <li class="drawer-link-item"><a href="#explore" class="drawer-link"><span class="drawer-tag">03</span> SOLAR
++        <li class="drawer-link-item"><a href="#solar-system" class="drawer-link"><span class="drawer-tag">03</span> SOLAR
+             SYSTEM</a></li>
+-        <li class="drawer-link-item"><a href="#explore" class="drawer-link"><span class="drawer-tag">04</span> EARTH
++        <li class="drawer-link-item"><a href="#earth-science" class="drawer-link"><span class="drawer-tag">04</span> EARTH
+             SCIENCE</a></li>
+-        <li class="drawer-link-item"><a href="#explore" class="drawer-link"><span class="drawer-tag">05</span> SPACE
++        <li class="drawer-link-item"><a href="#space-tech" class="drawer-link"><span class="drawer-tag">05</span> SPACE
+             TECH</a></li>
+-        <li class="drawer-link-item"><a href="#explore" class="drawer-link"><span class="drawer-tag">06</span>
++        <li class="drawer-link-item"><a href="#aeronautics" class="drawer-link"><span class="drawer-tag">06</span>
+             AERONAUTICS</a></li>
+       </ul>
+       <div class="drawer-footer">
+@@ -52,7 +52,7 @@
+       <div class="header-right">
+         <div class="header-controls">
+           <label class="language-control">
+-            <!-- <span class="sr-only">Language</span> -->
++            <span class="sr-only">Language</span>
+             <select id="languageSelect" aria-label="Select Language">
+               <option value="en">English</option>
+               <option value="hi">हिन्दी</option>
+@@ -75,7 +75,7 @@
+
+   <main>
+     <!-- HERO SECTION -->
+-    <section class="hero-section">
++    <section class="hero-section" id="missions">
+       <div class="site-container">
+         <div class="hero-header fade-in-up">
+           <div class="hero-accent-line"></div>
+@@ -95,9 +95,9 @@
+                 alt="Artemis Moon Mission" loading="lazy"
+                 onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80';">
+               <div class="card-overlay">
+-                <span class="card-tag">HUMAN SPACEFLIGHT</span>
+-                <h3 class="card-title">Artemis III</h3>
+-                <button class="card-cta-btn">EXPLORE ARTEMIS &rarr;</button>
++                <span class="card-tag" data-i18n="card1Tag">HUMAN SPACEFLIGHT</span>
++                <h2 class="card-title" data-i18n="card1Title">Artemis III</h2>
++                <button class="card-cta-btn" data-i18n="card1Cta">EXPLORE ARTEMIS &rarr;</button>
+               </div>
+             </div>
+
+@@ -107,9 +107,9 @@
+                 alt="James Webb Space Telescope Deep Field" loading="lazy"
+                 onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=800&q=80';">
+               <div class="card-overlay">
+-                <span class="card-tag">ASTROPHYSICS</span>
+-                <h3 class="card-title">JWST Deep Field</h3>
+-                <button class="card-cta-btn">EXPLORE DATA &rarr;</button>
++                <span class="card-tag" data-i18n="card2Tag">ASTROPHYSICS</span>
++                <h2 class="card-title" data-i18n="card2Title">JWST Deep Field</h2>
++                <button class="card-cta-btn" data-i18n="card2Cta">EXPLORE DATA &rarr;</button>
+               </div>
+             </div>
+
+@@ -119,9 +119,9 @@
+                 alt="Europa Clipper Ocean Moon" loading="lazy"
+                 onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80';">
+               <div class="card-overlay">
+-                <span class="card-tag">OCEAN WORLDS</span>
+-                <h3 class="card-title">Europa Clipper</h3>
+-                <button class="card-cta-btn">EXPLORE OCEAN MOON &rarr;</button>
++                <span class="card-tag" data-i18n="card3Tag">OCEAN WORLDS</span>
++                <h2 class="card-title" data-i18n="card3Title">Europa Clipper</h2>
++                <button class="card-cta-btn" data-i18n="card3Cta">EXPLORE OCEAN MOON &rarr;</button>
+               </div>
+             </div>
+
+@@ -131,9 +131,9 @@
+                 alt="Mars Perseverance Rover" loading="lazy"
+                 onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80';">
+               <div class="card-overlay">
+-                <span class="card-tag">MARS EXPLORATION</span>
+-                <h3 class="card-title">Perseverance</h3>
+-                <button class="card-cta-btn">EXPLORE MARS &rarr;</button>
++                <span class="card-tag" data-i18n="card4Tag">MARS EXPLORATION</span>
++                <h2 class="card-title" data-i18n="card4Title">Perseverance</h2>
++                <button class="card-cta-btn" data-i18n="card4Cta">EXPLORE MARS &rarr;</button>
+               </div>
+             </div>
+
+@@ -143,9 +143,9 @@
+                 alt="Dragonfly Saturn Titan Expedition" loading="lazy"
+                 onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80';">
+               <div class="card-overlay">
+-                <span class="card-tag">OUTER PLANETS</span>
+-                <h3 class="card-title">Dragonfly Titan</h3>
+-                <button class="card-cta-btn">EXPLORE TITAN &rarr;</button>
++                <span class="card-tag" data-i18n="card5Tag">OUTER PLANETS</span>
++                <h2 class="card-title" data-i18n="card5Title">Dragonfly Titan</h2>
++                <button class="card-cta-btn" data-i18n="card5Cta">EXPLORE TITAN &rarr;</button>
+               </div>
+             </div>
+           </div>
+@@ -156,7 +156,7 @@
+     </section>
+
+     <!-- FEATURED ARTICLE INTRO (2-COLUMN EDITORIAL) -->
+-    <section class="featured-article-section">
++    <section class="featured-article-section" id="jwst">
+       <div class="site-container">
+         <div class="article-intro-grid fade-in-up">
+           <div class="article-intro-left">
+@@ -180,7 +180,8 @@
+             <div class="author-block">
+               <img class="author-avatar"
+                 src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80"
+-                alt="Dr. Jane Rigby">
++                alt="Dr. Jane Rigby"
++                onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=200&q=80';">
+               <div class="author-meta">
+                 <span class="author-name">DR. JANE RIGBY</span>
+                 <span class="author-date" data-i18n="authorDate">JWST SENIOR PROJECT SCIENTIST • NASA GSFC</span>
+@@ -197,7 +198,7 @@
+     <nav class="category-nav-bar">
+       <div class="site-container">
+         <div class="category-nav-inner">
+-          <a href="#" class="category-item active">
++          <a href="#missions" class="category-item active">
+             <svg viewBox="0 0 24 24">
+               <path
+                 d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.71.79-1.81.2-2.55l-3.2-3.2c-.74-.59-1.84-.51-2.55.2z" />
+@@ -206,7 +207,7 @@
+             </svg>
+             <span data-i18n="catMissions">MISSIONS</span>
+           </a>
+-          <a href="#" class="category-item">
++          <a href="#jwst" class="category-item">
+             <svg viewBox="0 0 24 24">
+               <circle cx="12" cy="12" r="10" />
+               <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+@@ -214,27 +215,27 @@
+             </svg>
+             <span data-i18n="catJWST">JWST DISCOVERIES</span>
+           </a>
+-          <a href="#" class="category-item">
++          <a href="#solar-system" class="category-item">
+             <svg viewBox="0 0 24 24">
+               <circle cx="12" cy="12" r="9" />
+               <ellipse cx="12" cy="12" rx="11" ry="4" transform="rotate(-30 12 12)" />
+             </svg>
+             <span data-i18n="catSolarSystem">SOLAR SYSTEM</span>
+           </a>
+-          <a href="#" class="category-item">
++          <a href="#earth-science" class="category-item">
+             <svg viewBox="0 0 24 24">
+               <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+             </svg>
+             <span data-i18n="catEarth">EARTH SCIENCE</span>
+           </a>
+-          <a href="#" class="category-item">
++          <a href="#space-tech" class="category-item">
+             <svg viewBox="0 0 24 24">
+               <polygon
+                 points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+             </svg>
+             <span data-i18n="catTech">SPACE TECH</span>
+           </a>
+-          <a href="#" class="category-item">
++          <a href="#aeronautics" class="category-item">
+             <svg viewBox="0 0 24 24">
+               <path
+                 d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.7 5.2c.3.4.8.5 1.3.3l.5-.3c.4-.2.6-.6.5-1.1z" />
+@@ -246,14 +247,14 @@
+     </nav>
+
+     <!-- MAIN ARTICLE & ASYMMETRIC COLLAGE -->
+-    <section class="main-article-section" id="explore">
++    <section class="main-article-section" id="solar-system">
+       <div class="site-container">
+         <div class="asymmetric-article-grid fade-in-up">
+           <!-- LEFT COLUMN EDITORIAL CONTENT -->
+           <div class="article-main-content">
+             <div class="headline-wrapper">
+               <div class="yellow-highlight-box"></div>
+-              <h2 class="large-article-headline" data-i18n="section2Title">Searching for life<br>across ocean worlds
++              <h2 class="large-article-headline"><span data-i18n="section2Title1">Searching for life</span><br><span data-i18n="section2Title2">across ocean worlds</span>
+               </h2>
+             </div>
+
+@@ -275,27 +276,30 @@
+                 Are we alone in the universe?"
+               </div>
+
+-              <p data-i18n="section3P2">
+-                <mark class="highlight-yellow">The Artemis campaign will establish sustainable human presence on the
+-                  Moon</mark>, serving as a proving ground for future crewed missions to Mars. Through the Space Launch
+-                System (SLS) rocket and Orion spacecraft, NASA is pioneering a new era of deep space exploration.
++              <p>
++                <mark class="highlight-yellow" data-i18n="section3P2_mark">The Artemis campaign will establish sustainable human presence on the
++                  Moon</mark><span data-i18n="section3P2_text">, serving as a proving ground for future crewed missions to Mars. Through the Space Launch
++                System (SLS) rocket and Orion spacecraft, NASA is pioneering a new era of deep space exploration.</span>
+               </p>
+             </div>
+           </div>
+
+           <!-- RIGHT COLUMN ASYMMETRIC IMAGE COLLAGE -->
+           <div class="asymmetric-image-collage">
+             <div class="collage-img-box collage-img-1">
+               <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=800&q=80"
+-                alt="NASA James Webb Deep Space Nebula" loading="lazy">
++                alt="NASA James Webb Deep Space Nebula" loading="lazy"
++                onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80';">
+             </div>
+             <div class="collage-img-box collage-img-2">
+               <img src="https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=600&q=80"
+-                alt="NASA SLS Rocket Launch" loading="lazy">
++                alt="NASA SLS Rocket Launch" loading="lazy"
++                onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80';">
+             </div>
+             <div class="collage-img-box collage-img-3">
+               <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=600&q=80"
+-                alt="Astronaut Spacewalk on ISS" loading="lazy">
++                alt="Astronaut Spacewalk on ISS" loading="lazy"
++                onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80';">
+             </div>
+           </div>
+         </div>
+@@ -303,7 +307,7 @@
+     </section>
+
+     <!-- EDITORIAL STORIES & BLACK RELATED PANEL -->
+-    <section class="stories-and-panel-section">
++    <section class="stories-and-panel-section" id="earth-science">
+       <div class="site-container">
+         <div class="stories-panel-grid fade-in-up">
+           <!-- DUAL STORY PREVIEW CARDS -->
+@@ -312,7 +316,8 @@
+             <article class="story-card">
+               <div class="story-img-wrap">
+                 <img src="https://images.unsplash.com/photo-1541185933-ef5d8ed016c2?auto=format&fit=crop&w=800&q=80"
+-                  alt="Artemis Astronaut Crew Training" loading="lazy">
++                  alt="Artemis Astronaut Crew Training" loading="lazy"
++                  onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80';">
+               </div>
+               <div class="story-card-body">
+                 <h3 class="story-card-title" data-i18n="story1Title">Artemis II Crew Prepares for Lunar Orbital Mission
+@@ -344,7 +349,8 @@
+             <article class="story-card">
+               <div class="story-img-wrap">
+                 <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80"
+-                  alt="NASA Earth Ocean PACE Observatory" loading="lazy">
++                  alt="NASA Earth Ocean PACE Observatory" loading="lazy"
++                  onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80';">
+               </div>
+               <div class="story-card-body">
+                 <h3 class="story-card-title" data-i18n="story2Title">PACE Satellite Returns First Hyperspectral Ocean
+@@ -433,7 +439,7 @@
+         </div>
+
+         <!-- Col 3: Resources -->
+-        <div>
++        <div id="space-tech">
+           <h4 class="footer-col-title" data-i18n="footCol2">RESOURCES</h4>
+           <ul class="footer-links">
+             <li><a href="#" data-i18n="linkReview">NASA Image Gallery</a></li>
+@@ -444,7 +450,7 @@
+         </div>
+
+         <!-- Col 4: Address -->
+-        <div>
++        <div id="aeronautics">
+           <h4 class="footer-col-title" data-i18n="footCol3">HEADQUARTERS</h4>
+           <p class="footer-desc">
+             NASA Headquarters<br>
+diff --git a/script.js b/script.js
+index cccb2e4..9625345 100644
+--- a/script.js
++++ b/script.js
+@@ -2,6 +2,21 @@
+   en: {
+     heroTitle: "Exploring the Secrets of the Cosmos: Latest NASA Discoveries",
+     heroSubtitle: "OFFICIAL NASA MISSIONS, DEEP SPACE TELESCOPES & PLANETARY EXPEDITIONS",
++    card1Tag: "HUMAN SPACEFLIGHT",
++    card1Title: "Artemis III",
++    card1Cta: "EXPLORE ARTEMIS →",
++    card2Tag: "ASTROPHYSICS",
++    card2Title: "JWST Deep Field",
++    card2Cta: "EXPLORE DATA →",
++    card3Tag: "OCEAN WORLDS",
++    card3Title: "Europa Clipper",
++    card3Cta: "EXPLORE OCEAN MOON →",
++    card4Tag: "MARS EXPLORATION",
++    card4Title: "Perseverance",
++    card4Cta: "EXPLORE MARS →",
++    card5Tag: "OUTER PLANETS",
++    card5Title: "Dragonfly Titan",
++    card5Cta: "EXPLORE TITAN →",
+     introBadge: "NASA BREAKTHROUGH DISCOVERY",
+     section1Title: "Webb Telescope Detects Atmosphere & Water Compounds on Exoplanet K2-18b",
+     intro: "NASA's James Webb Space Telescope spectroscopic observation of exoplanet K2-18b, a sub-Neptune world 120 light-years away, revealed carbon-bearing molecules including methane and carbon dioxide in its atmosphere, expanding our understanding of habitable ocean worlds.",
+@@ -14,11 +29,13 @@
+     catEarth: "EARTH SCIENCE",
+     catTech: "SPACE TECH",
+     catAeronautics: "AERONAUTICS",
+-    section2Title: "Searching for life across ocean worlds",
++    section2Title1: "Searching for life",
++    section2Title2: "across ocean worlds",
+     section1P2: "NASA’s robotic exploration fleet is targeting the solar system's ocean worlds. Europa Clipper is traveling 1.8 billion miles to Jupiter’s moon Europa to determine if its subsurface liquid ocean possesses chemical ingredients suitable for microbial life.",
+     section3P1: "On Mars, the Perseverance rover continues collecting drill cores in Jezero Crater’s ancient river delta. Samples sealed in ultra-pure titanium tubes will be returned to Earth via the joint NASA-ESA Mars Sample Return campaign to search for ancient biosignatures.",
+     fact: '"By exploring Europa, Titan, and Mars, NASA is seeking to answer humanity\'s most fundamental question: Are we alone in the universe?"',
+-    section3P2: "The Artemis campaign will establish sustainable human presence on the Moon, serving as a proving ground for future crewed missions to Mars. Through the Space Launch System (SLS) rocket and Orion spacecraft, NASA is pioneering a new era of deep space exploration.",
++    section3P2_mark: "The Artemis campaign will establish sustainable human presence on the Moon",
++    section3P2_text: ", serving as a proving ground for future crewed missions to Mars. Through the Space Launch System (SLS) rocket and Orion spacecraft, NASA is pioneering a new era of deep space exploration.",
+     story1Title: "Artemis II Crew Prepares for Lunar Orbital Mission",
+     story1Desc: "Four astronauts complete high-fidelity Orion simulator tests at Johnson Space Center ahead of 10-day flight around the Moon.",
+     story2Title: "PACE Satellite Returns First Hyperspectral Ocean Images",
+@@ -47,6 +64,21 @@
+   hi: {
+     heroTitle: "ब्रह्मांड के रहस्यों की खोज: नासा की नवीनतम खोजें",
+     heroSubtitle: "आधिकारिक नासा मिशन, गहरे अंतरिक्ष दूरबीन और ग्रहीय अभियान",
++    card1Tag: "मानव अंतरिक्ष उड़ान",
++    card1Title: "आर्टेमिस III",
++    card1Cta: "आर्टेमिस अन्वेषण →",
++    card2Tag: "खगोल भौतिकी",
++    card2Title: "JWST डीप फील्ड",
++    card2Cta: "डेटा अन्वेषण →",
++    card3Tag: "महासागरीय दुनिया",
++    card3Title: "यूरोपा क्लिपर",
++    card3Cta: "महासागरीय चंद्रमा अन्वेषण →",
++    card4Tag: "मंगल अन्वेषण",
++    card4Title: "पर्सवेरेंस",
++    card4Cta: "मंगल अन्वेषण →",
++    card5Tag: "बाहरी ग्रह",
++    card5Title: "ड्रैगनफ्लाई टाइटन",
++    card5Cta: "टाइटन अन्वेषण →",
+     introBadge: "नासा की क्रांतिकारी खोज",
+     section1Title: "वेब टेलीस्कोप ने एक्सोप्लैनेट K2-18b के वायुमंडल में जल और कार्बन यौगिकों का पता लगाया",
+     intro: "120 प्रकाश वर्ष दूर स्थित उप-नेपच्यून ग्रह K2-18b के नासा के जेम्स वेब स्पेस टेलीस्कोप स्पेक्ट्रोस्कोपिक अवलोकन ने इसके वायुमंडल में मीथेन और कार्बन डाइऑक्साइड सहित कार्बन युक्त अणुओं का खुलासा किया।",
+@@ -57,11 +89,13 @@
+     catEarth: "पृथ्वी विज्ञान",
+     catTech: "अंतरिक्ष तकनीक",
+     catAeronautics: "एरोनॉटिक्स",
+-    section2Title: "महासागरीय दुनिया में जीवन की खोज",
++    section2Title1: "महासागरीय दुनिया में",
++    section2Title2: "जीवन की खोज",
+     section1P2: "नासा का रोबोटिक अन्वेषण बेड़ा सौर मंडल के महासागरीय दुनिया को लक्षित कर रहा है। यूरोपा क्लिपर बृहस्पति के चंद्रमा यूरोपा की 1.8 अरब मील की यात्रा कर रहा है ताकि यह निर्धारित किया जा सके कि क्या इसका उप-सतह तरल महासागर सूक्ष्मजीव जीवन के लिए उपयुक्त है।",
+     section3P1: "मंगल ग्रह पर, पर्सवेरेंस रोवर जेज़ेरो क्रेटर के प्राचीन नदी डेल्टा में ड्रिल कोर एकत्र करना जारी रखता है। शुद्ध टाइटेनियम ट्यूबों में सील किए गए नमूनों को प्राचीन बायोसिग्नेचर की खोज के लिए संयुक्त नासा-ईएसए मंगल नमूना वापसी अभियान के माध्यम से पृथ्वी पर वापस लाया जाएगा।",
+     fact: '"यूरोपा, टाइटन और मंगल का अन्वेषण करके, नासा मानवता के सबसे मौलिक प्रश्न का उत्तर देने की कोशिश कर रहा है: क्या हम ब्रह्मांड में अकेले हैं?"',
+-    section3P2: "आर्टेमिस अभियान चंद्रमा पर स्थायी मानव उपस्थिति स्थापित करेगा, जो मंगल ग्रह पर भविष्य के मानव मिशनों के लिए एक परीक्षण आधार के रूप में कार्य करेगा। अंतरिक्ष प्रक्षेपण प्रणाली (एसएलएस) रॉकेट और ओरियन अंतरिक्ष यान के माध्यम से, नासा गहरे अंतरिक्ष अन्वेषण के एक नए युग का नेतृत्व कर रहा है।",
++    section3P2_mark: "आर्टेमिस अभियान चंद्रमा पर स्थायी मानव उपस्थिति स्थापित करेगा",
++    section3P2_text: ", जो मंगल ग्रह पर भविष्य के मानव मिशनों के लिए एक परीक्षण आधार के रूप में कार्य करेगा। अंतरिक्ष प्रक्षेपण प्रणाली (एसएलएस) रॉकेट और ओरियन अंतरिक्ष यान के माध्यम से, नासा गहरे अंतरिक्ष अन्वेषण के एक नए युग का नेतृत्व कर रहा है।",
+     story1Title: "आर्टेमिस II क्रू चंद्र कक्षीय मिशन की तैयारी कर रहा है",
+     story1Desc: "चार अंतरिक्ष यात्री चंद्रमा के चारों ओर 10 दिवसीय उड़ान से पहले जॉनसन स्पेस सेंटर में उच्च निष्ठा ओरियन सिम्युलेटर परीक्षण पूरा करते हैं।",
+     story2Title: "पेस उपग्रह ने पहली हाइपरस्पेक्ट्रल महासागर छवियां प्रदान कीं",
+@@ -92,6 +126,21 @@
+   as: {
+     heroTitle: "মহাজগতৰ ৰহস্যৰ সন্ধান: নাছাৰ শেহতীয়া আৱিষ্কাৰসমূহ",
+     heroSubtitle: "আৰ্থিকভাৱে অনুমোদিত নাছা অভিযান, গভীৰ মহাকাশ দূৰবীক্ষণ আৰু গ্ৰহ সংক্ৰান্তিয় অভিযান",
++    card1Tag: "মানৱ মহাকাশযাত্ৰা",
++    card1Title: "আৰ্টেমিছ III",
++    card1Cta: "আৰ্টেমিছ অন্বেষণ →",
++    card2Tag: "জ্যোতিৰ்பদাৰ্থবিজ্ঞান",
++    card2Title: "JWST ডিপ ফিল্ড",
++    card2Cta: "তথ্য অন্বেষণ →",
++    card3Tag: "মহাসাগৰীয় জগত",
++    card3Title: "ইউৰোপা ক্লিপাৰ",
++    card3Cta: "মহাসাগৰীয় চন্দ্ৰ অন্বেষণ →",
++    card4Tag: "মংগল অন্বেষণ",
++    card4Title: "পাৰ্চিভাৰেন্স",
++    card4Cta: "মংগল অন্বেষণ →",
++    card5Tag: "বাহিৰৰ গ্ৰহ",
++    card5Title: "ড্ৰেগনফ্লাই টাইটান",
++    card5Cta: "টাইটান অন্বেষণ →",
+     introBadge: "নাছাৰ যুগান্তকাৰী আৱিষ্কাৰ",
+     section1Title: "ৱেব টেলিস্কোপে বহিঃগ্ৰহ K2-18b ৰ বায়ুমণ্ডলত পানী আৰু কাৰ্বন যৌগ চিনাক্ত কৰিছে",
+     intro: "১২০ আলোকবৰ্ষ দূৰত অৱস্থিত উপ-নেপচুন গ্ৰহ K2-18b ৰ নাছাৰ জেৰ্মছ ৱেব স্পেচ টেলিস্কোপৰ নিৰীক্ষণে ইয়াৰ বায়ুমণ্ডলত মিথেন আৰু কাৰ্বন ডাই অক্সাইডকে ধৰি কাৰ্বনযুক্ত অণুৰ উপস্থিতি প্ৰকাশ কৰিছে।",
+@@ -100,11 +149,13 @@
+     catEarth: "পৃথিৱী বিজ্ঞান",
+     catTech: "মহাকাশ প্ৰযুক্তি",
+     catAeronautics: "এৰোনটিক্স",
+-    section2Title: "মহাসাগৰীয় জগতসমূহত জীৱনৰ সন্ধান",
++    section2Title1: "মহাসাগৰীয় জগতসমূহত",
++    section2Title2: "জীৱনৰ সন্ধান",
+     section1P2: "নাছাৰ ৰবটিক অন্বেষণ দলে সৌৰজগতৰ মহাসাগৰীয় গ্ৰহসমূহক লক্ষ্য কৰি লৈছে। ইউৰোপা ক্লিপাৰে বৃহস্পতিৰ উপগ্ৰহ ইউৰোপালৈ ১.৮ বিলিয়ন মাইল যাত্ৰা কৰিছে যাতে ইয়াৰ ভূগৰ্ভস্থ পানী অনুজীৱৰ বাবে উপযুক্ত হয় নে নহয় নিৰ্ধাৰণ কৰিব পৰা যায়।",
+     section3P1: "মংগল গ্ৰহৰ জেজেৰো ক্ৰেটাৰৰ প্ৰাচীন নদী উপত্যকাত পাৰ্চিভাৰেন্স ৰভাৰে নমুনা সংগ্ৰহ অব্যাহত ৰাখিছে। প্ৰাচীন জীৱৰ সন্ধানৰ বাবে নাছা-ইএছএ যুটীয়া অভিযানৰ জৰিয়তে এই নমুনা পৃথিৱীলৈ অনা হ’ব।",
+     fact: '"ইউৰোপা, টাইটান আৰু মংগল অন্বেষণ কৰি নাছাই মানৱজাতিৰ আটাইতকৈ মৌলিক প্ৰশ্নৰ উত্তৰ দিবলৈ চেষ্টা কৰিছে: আমি মহাবিশ্বত অকলশৰীয়া নেকি?"',
+-    section3P2: "আৰ্টেমিছ অভিযানে চন্দ্ৰত স্থায়ী মানৱ উপস্থিতি স্থাপন কৰিব, যিয়ে মংগল গ্ৰহলৈ ভৱিষ্যতৰ অভিযানৰ বাবে এক ভেটি হিচাপে কাম কৰিব। এচএলএচ ৰকেট আৰু অৰিয়ন মহাকাশযানৰ জৰিয়তে নাছাই মহাকাশ অন্বেষণৰ নতুন যুগৰ নেতৃত্ব দিছে।",
++    section3P2_mark: "আৰ্টেমিছ অভিযানে চন্দ্ৰত স্থায়ী মানৱ উপস্থিতি স্থাপন কৰিব",
++    section3P2_text: ", যিয়ে মংগল গ্ৰহলৈ ভৱিষ্যতৰ অভিযানৰ বাবে এক ভেটি হিচাপে কাম কৰিব। এচএলএচ ৰকেট আৰু অৰিয়ন মহাকাশযানৰ জৰিয়তে নাছাই মহাকাশ অন্বেষণৰ নতুন যুগৰ নেতৃত্ব দিছে।",
+     story1Title: "আৰ্টেমিছ II ক্ৰু চন্দ্ৰৰ কক্ষপথীয় অভিযানৰ বাবে প্ৰস্তুত হৈছে",
+     story1Desc: "চাৰিগৰাকী মহাকাশচাৰীয়ে চন্দ্ৰৰ চাৰিওফালে ১০ দিনীয়া উৰণৰ পূৰ্বে জনছন স্পেচ চেণ্টাৰত প্ৰশিক্ষণ সম্পূৰ্ণ কৰে।",
+     story2Title: "পেচ উপগ্ৰহই প্ৰথম হাইপাৰস্পেকট্ৰেল মহাসাগৰৰ ছবি প্ৰদান কৰিছে",
+@@ -137,6 +188,21 @@
+   ar: {
+     heroTitle: "استكشاف أسرار الكون: أحدث اكتشافات ناسا الفضائية",
+     heroSubtitle: "مهام ناسا الرسمية، تلسكوبات الفضاء العميق والبعثات الكوكبية",
++    card1Tag: "رحلات الفضاء المأهولة",
++    card1Title: "أرتميس 3",
++    card1Cta: "استكشف أرتميس ←",
++    card2Tag: "الفيزياء الفلكية",
++    card2Title: "حقل ويب العميق",
++    card2Cta: "استكشف البيانات ←",
++    card3Tag: "عوالم المحيطات",
++    card3Title: "أوروبا كليبر",
++    card3Cta: "استكشف قمر المحيط ←",
++    card4Tag: "استكشاف المريخ",
++    card4Title: "برسفيرنس",
++    card4Cta: "استكشف المريخ ←",
++    card5Tag: "الكواكب الخارجية",
++    card5Title: "دراغون فلاي تيتان",
++    card5Cta: "استكشف تيتان ←",
+     introBadge: "اكتشاف علمي ثوري من ناسا",
+     section1Title: "تلسكوب ويب يكتشف الغلاف الجوي ومركبات المياه على كوكب K2-18b",
+     intro: "كشفت الملاحظات الطيفية لتلسكوب جيمس ويب الفضائي التابع لناسا عن وجود جزيئات كربونية بما في ذلك الميثان وثاني أكسيد الكربون في الغلاف الجوي للكوكب K2-18b الواقع على بعد 120 سنة ضوئية.",
+@@ -143,11 +209,13 @@
+     catEarth: "علوم الأرض",
+     catTech: "تكنولوجيا الفضاء",
+     catAeronautics: "الطيران",
+-    section2Title: "البحث عن الحياة عبر العوالم المحيطية",
++    section2Title1: "البحث عن الحياة",
++    section2Title2: "عبر العوالم المحيطية",
+     section1P2: "تستهدف أسطول ناسا للاستكشاف الروبوتي العوالم المحيطية في النظام الشمسي. تسافر مركبة أوروبا كليبر مسافة 1.8 مليار ميل إلى قمر المشتري أوروبا لتحديد ما إذا كان محيطها السائل تحت السطحي يمتلك المقومات المناسبة للحياة.",
+     section3P1: "على المريخ، تواصل مركبة برسفيرنس جمع عينات الصخور في دلتا نهر فوهة جيزيرو. وسيتم إعادة العينات المختومة في أنابيب التيتانيوم النقي إلى الأرض عبر حملة مشتركة بين ناسا ووكالة الفضاء الأوروبية للبحث عن آثار الحياة القديمة.",
+     fact: '"من خلال استكشاف أوروبا وتيتان والمريخ، تسعى ناسا للإجابة على السؤال الأكثر أهمية للبشرية: هل نحن وحدنا في هذا الكون؟"',
+-    section3P2: "ستعمل برنامج أرتميس على إقامة حضور بشري مستدام على القمر، ليكون بمثابة حقل تجارب للمهام المأهولة المستقبلية إلى المريخ. ومن خلال صاروخ SLS ومركبة أوريون، تقود ناسا عصرًا جديدًا لاستكشاف الفضاء العميق.",
++    section3P2_mark: "ستعمل برنامج أرتميس على إقامة حضور بشري مستدام على القمر",
++    section3P2_text: "، ليكون بمثابة حقل تجارب للمهام المأهولة المستقبلية إلى المريخ. ومن خلال صاروخ SLS ومركبة أوريون، تقود ناسا عصرًا جديدًا لاستكشاف الفضاء العميق.",
+     story1Title: "طاقم أرتميس 2 يستعد لمهمة الدوران حول القمر",
+     story1Desc: "أكمل أربعة رواد فضاء اختبارات محاكاة مركبة أوريون عالية الدقة في مركز جونسون الفضائي قبل رحلتهم التي تستغرق 10 أيام حول القمر.",
+     story2Title: "القمر الصناعي PACE يلتقط أول الصور فائقة الطيف للمحيطات",
+diff --git a/style.css b/style.css
+index d085dfd..2a39b36 100644
+--- a/style.css
++++ b/style.css
+@@ -1,4 +1,4 @@
+-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;0,900;1,600&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap');
++@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;0,900;1,600&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Noto+Sans+Arabic:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@400;500;600;700&display=swap');
+
+ :root {
+   --bg-warm: #F6F5F2;
+@@ -20,6 +20,21 @@
+   --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+   --container-width: 1240px;
+ }
++
++:root[lang="hi"] {
++  --font-serif: 'Noto Serif Devanagari', serif;
++  --font-sans: 'Noto Sans Devanagari', sans-serif;
++}
++
++:root[lang="as"] {
++  --font-serif: 'Noto Serif Bengali', serif;
++  --font-sans: 'Noto Sans Bengali', sans-serif;
++}
++
++:root[lang="ar"] {
++  --font-serif: 'Noto Sans Arabic', sans-serif;
++  --font-sans: 'Noto Sans Arabic', sans-serif;
++}
+
+ body.dark {
+   --bg-warm: #07090E;
+@@ -59,6 +74,18 @@
+   outline-offset: 3px;
+   border-radius: 2px;
+ }
++
++.sr-only {
++  position: absolute;
++  width: 1px;
++  height: 1px;
++  padding: 0;
++  margin: -1px;
++  overflow: hidden;
++  clip: rect(0, 0, 0, 0);
++  white-space: nowrap;
++  border: 0;
++}
+
+ /* Typography Helpers */
+ .font-serif {
