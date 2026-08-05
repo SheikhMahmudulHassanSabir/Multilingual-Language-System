@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="NASA CHRONICLE ✦ Official Editorial Coverage of NASA Missions, Deep Space Discoveries, and Astronomical Updates">
+  <title>NASA CHRONICLE ✦ Official Space Missions & Deep Space Discoveries</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- MOBILE NAVIGATION DRAWER OVERLAY -->
+  <div class="nav-drawer-overlay" id="navDrawer" aria-hidden="true" role="dialog" aria-label="NASA Navigation Drawer">
+    <div class="drawer-header">
+      <a class="brand-logo" href="#" aria-label="NASA Chronicle Home">
+        NASA CHRONICLE <span class="nasa-meatball-badge">NASA</span>
+      </a>
+      <button class="drawer-close-btn" id="drawerCloseBtn" aria-label="Close navigation menu">&times;</button>
+    </div>
+    <div class="drawer-content">
+      <ul class="drawer-links">
+        <li class="drawer-link-item"><a href="#explore" class="drawer-link"><span class="drawer-tag">01</span>
+            MISSIONS</a></li>
+        <li class="drawer-link-item"><a href="#explore" class="drawer-link"><span class="drawer-tag">02</span> JWST
+            DISCOVERIES</a></li>
+        <li class="drawer-link-item"><a href="#explore" class="drawer-link"><span class="drawer-tag">03</span> SOLAR
+            SYSTEM</a></li>
+        <li class="drawer-link-item"><a href="#explore" class="drawer-link"><span class="drawer-tag">04</span> EARTH
+            SCIENCE</a></li>
+        <li class="drawer-link-item"><a href="#explore" class="drawer-link"><span class="drawer-tag">05</span> SPACE
+            TECH</a></li>
+        <li class="drawer-link-item"><a href="#explore" class="drawer-link"><span class="drawer-tag">06</span>
+            AERONAUTICS</a></li>
+      </ul>
+      <div class="drawer-footer">
+        <span>Official NASA Editorial Publication</span>
+        <span>National Aeronautics and Space Administration • Washington, D.C.</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- MINIMAL EDITORIAL HEADER -->
+  <header class="site-header">
+    <div class="site-container header-inner">
+      <a class="brand-logo" href="#" aria-label="NASA Chronicle Home">
+        NASA CHRONICLE <span class="nasa-meatball-badge">NASA</span> <span class="brand-dot"></span>
+      </a>
+
+      <div class="header-right">
+        <div class="header-controls">
+          <label class="language-control">
+            <!-- <span class="sr-only">Language</span> -->
+            <select id="languageSelect" aria-label="Select Language">
+              <option value="en">English</option>
+              <option value="hi">हिन्दी</option>
+              <option value="as">অসমীয়া</option>
+              <option value="ar">العربية</option>
+            </select>
+          </label>
+
+          <button id="themeToggle" class="icon-btn" type="button" aria-label="Toggle dark mode"
+            title="Toggle dark mode">◐</button>
+        </div>
+
+        <button class="menu-drawer-btn" id="menuOpenBtn" aria-label="Open Navigation Menu" aria-expanded="false">
+          <span>EXPLORE</span>
+          <span>☰</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero-section">
+      <div class="site-container">
+        <div class="hero-header fade-in-up">
+          <div class="hero-accent-line"></div>
+          <h1 class="hero-title" data-i18n="heroTitle">Exploring the Secrets of the Cosmos: Latest NASA Discoveries</h1>
+          <p class="hero-subtitle" data-i18n="heroSubtitle">OFFICIAL NASA MISSIONS, DEEP SPACE TELESCOPES & PLANETARY
+            EXPEDITIONS</p>
+        </div>
+
+        <!-- HORIZONTAL CAROUSEL -->
+        <div class="hero-carousel-wrapper fade-in-up">
+          <button class="carousel-nav-btn prev" id="carouselPrev" aria-label="Previous card">&lsaquo;</button>
+
+          <div class="hero-carousel-track" id="carouselTrack">
+            <!-- Card 1 -->
+            <div class="destination-card">
+              <img src="https://images.unsplash.com/photo-1541185933-ef5d8ed016c2?auto=format&fit=crop&w=800&q=80"
+                alt="Artemis Moon Mission" loading="lazy"
+                onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80';">
+              <div class="card-overlay">
+                <span class="card-tag">HUMAN SPACEFLIGHT</span>
+                <h3 class="card-title">Artemis III</h3>
+                <button class="card-cta-btn">EXPLORE ARTEMIS &rarr;</button>
+              </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="destination-card">
+              <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1000&q=80"
+                alt="James Webb Space Telescope Deep Field" loading="lazy"
+                onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=800&q=80';">
+              <div class="card-overlay">
+                <span class="card-tag">ASTROPHYSICS</span>
+                <h3 class="card-title">JWST Deep Field</h3>
+                <button class="card-cta-btn">EXPLORE DATA &rarr;</button>
+              </div>
+            </div>
+
+            <!-- Card 3 (DEFAULT CENTER) -->
+            <div class="destination-card featured">
+              <img src="https://images.unsplash.com/photo-1614732414444-096e5f1122d5?auto=format&fit=crop&w=800&q=80"
+                alt="Europa Clipper Ocean Moon" loading="lazy"
+                onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80';">
+              <div class="card-overlay">
+                <span class="card-tag">OCEAN WORLDS</span>
+                <h3 class="card-title">Europa Clipper</h3>
+                <button class="card-cta-btn">EXPLORE OCEAN MOON &rarr;</button>
+              </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="destination-card">
+              <img src="https://images.unsplash.com/photo-1614728894747-a83421e2b9c9?auto=format&fit=crop&w=800&q=80"
+                alt="Mars Perseverance Rover" loading="lazy"
+                onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80';">
+              <div class="card-overlay">
+                <span class="card-tag">MARS EXPLORATION</span>
+                <h3 class="card-title">Perseverance</h3>
+                <button class="card-cta-btn">EXPLORE MARS &rarr;</button>
+              </div>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="destination-card">
+              <img src="https://images.unsplash.com/photo-1506703719100-a0f3a48c0f86?auto=format&fit=crop&w=800&q=80"
+                alt="Dragonfly Saturn Titan Expedition" loading="lazy"
+                onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80';">
+              <div class="card-overlay">
+                <span class="card-tag">OUTER PLANETS</span>
+                <h3 class="card-title">Dragonfly Titan</h3>
+                <button class="card-cta-btn">EXPLORE TITAN &rarr;</button>
+              </div>
+            </div>
+          </div>
+
+          <button class="carousel-nav-btn next" id="carouselNext" aria-label="Next card">&rsaquo;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED ARTICLE INTRO (2-COLUMN EDITORIAL) -->
+    <section class="featured-article-section">
+      <div class="site-container">
+        <div class="article-intro-grid fade-in-up">
+          <div class="article-intro-left">
+            <span class="editorial-badge" data-i18n="introBadge">NASA BREAKTHROUGH DISCOVERY</span>
+            <h2 class="intro-headline" data-i18n="section1Title">Webb Telescope Detects Atmosphere & Water Compounds on
+              Exoplanet K2-18b</h2>
+            <p class="intro-desc" data-i18n="intro">
+              NASA's James Webb Space Telescope spectroscopic observation of exoplanet K2-18b, a sub-Neptune world 120
+              light-years away, revealed carbon-bearing molecules including methane and carbon dioxide in its
+              atmosphere, expanding our understanding of habitable ocean worlds.
+            </p>
+            <a href="#explore" class="read-more-cta" data-i18n="readMore">READ FULL NASA REPORT &rarr;</a>
+          </div>
+
+          <div class="article-intro-right">
+            <p class="intro-excerpt" data-i18n="section1P1">
+              Analyzing near-infrared light passing through the planet's atmosphere as it transited its host star, JWST
+              provided unprecedented clarity into exoplanetary chemistry. This discovery marks a critical milestone in
+              characterization of habitable zone atmospheres beyond our solar system.
+            </p>
+            <div class="author-block">
+              <img class="author-avatar"
+                src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80"
+                alt="Dr. Jane Rigby">
+              <div class="author-meta">
+                <span class="author-name">DR. JANE RIGBY</span>
+                <span class="author-date" data-i18n="authorDate">JWST SENIOR PROJECT SCIENTIST • NASA GSFC</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="watermark-bg">NASA</div>
+      </div>
+    </section>
+
+    <!-- CATEGORY NAVIGATION BAR (FULL WIDTH BLACK) -->
+    <nav class="category-nav-bar">
+      <div class="site-container">
+        <div class="category-nav-inner">
+          <a href="#" class="category-item active">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.71.79-1.81.2-2.55l-3.2-3.2c-.74-.59-1.84-.51-2.55.2z" />
+              <path
+                d="M12 15l-3-3M15 12l-3-3M11.5 5.5l5.8 5.8a4.95 4.95 0 0 0 6.6-6.6l-5.8-5.8c-2.4 2.4-4.2 4.2-6.6 6.6z" />
+            </svg>
+            <span data-i18n="catMissions">MISSIONS</span>
+          </a>
+          <a href="#" class="category-item">
+            <svg viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="10" />
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+              <path d="M2 12h20" />
+            </svg>
+            <span data-i18n="catJWST">JWST DISCOVERIES</span>
+          </a>
+          <a href="#" class="category-item">
+            <svg viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="9" />
+              <ellipse cx="12" cy="12" rx="11" ry="4" transform="rotate(-30 12 12)" />
+            </svg>
+            <span data-i18n="catSolarSystem">SOLAR SYSTEM</span>
+          </a>
+          <a href="#" class="category-item">
+            <svg viewBox="0 0 24 24">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            </svg>
+            <span data-i18n="catEarth">EARTH SCIENCE</span>
+          </a>
+          <a href="#" class="category-item">
+            <svg viewBox="0 0 24 24">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+            <span data-i18n="catTech">SPACE TECH</span>
+          </a>
+          <a href="#" class="category-item">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.7 5.2c.3.4.8.5 1.3.3l.5-.3c.4-.2.6-.6.5-1.1z" />
+            </svg>
+            <span data-i18n="catAeronautics">AERONAUTICS</span>
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- MAIN ARTICLE & ASYMMETRIC COLLAGE -->
+    <section class="main-article-section" id="explore">
+      <div class="site-container">
+        <div class="asymmetric-article-grid fade-in-up">
+          <!-- LEFT COLUMN EDITORIAL CONTENT -->
+          <div class="article-main-content">
+            <div class="headline-wrapper">
+              <div class="yellow-highlight-box"></div>
+              <h2 class="large-article-headline" data-i18n="section2Title">Searching for life<br>across ocean worlds
+              </h2>
+            </div>
+
+            <div class="editorial-body">
+              <p data-i18n="section1P2">
+                NASA’s robotic exploration fleet is targeting the solar system's ocean worlds. Europa Clipper is
+                traveling 1.8 billion miles to Jupiter’s moon Europa to determine if its subsurface liquid ocean
+                possesses chemical ingredients suitable for microbial life.
+              </p>
+
+              <p data-i18n="section3P1">
+                On Mars, the Perseverance rover continues collecting drill cores in Jezero Crater’s ancient river delta.
+                Samples sealed in ultra-pure titanium tubes will be returned to Earth via the joint NASA-ESA Mars Sample
+                Return campaign to search for ancient biosignatures.
+              </p>
+
+              <div class="quote-breakout" data-i18n="fact">
+                "By exploring Europa, Titan, and Mars, NASA is seeking to answer humanity's most fundamental question:
+                Are we alone in the universe?"
+              </div>
+
+              <p data-i18n="section3P2">
+                <mark class="highlight-yellow">The Artemis campaign will establish sustainable human presence on the
+                  Moon</mark>, serving as a proving ground for future crewed missions to Mars. Through the Space Launch
+                System (SLS) rocket and Orion spacecraft, NASA is pioneering a new era of deep space exploration.
+              </p>
+            </div>
+          </div>
+
+          <!-- RIGHT COLUMN ASYMMETRIC IMAGE COLLAGE -->
+          <div class="asymmetric-image-collage">
+            <div class="collage-img-box collage-img-1">
+              <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=800&q=80"
+                alt="NASA James Webb Deep Space Nebula" loading="lazy">
+            </div>
+            <div class="collage-img-box collage-img-2">
+              <img src="https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=600&q=80"
+                alt="NASA SLS Rocket Launch" loading="lazy">
+            </div>
+            <div class="collage-img-box collage-img-3">
+              <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=600&q=80"
+                alt="Astronaut Spacewalk on ISS" loading="lazy">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDITORIAL STORIES & BLACK RELATED PANEL -->
+    <section class="stories-and-panel-section">
+      <div class="site-container">
+        <div class="stories-panel-grid fade-in-up">
+          <!-- DUAL STORY PREVIEW CARDS -->
+          <div class="stories-dual-cards">
+            <!-- Story Card 1 -->
+            <article class="story-card">
+              <div class="story-img-wrap">
+                <img src="https://images.unsplash.com/photo-1541185933-ef5d8ed016c2?auto=format&fit=crop&w=800&q=80"
+                  alt="Artemis Astronaut Crew Training" loading="lazy">
+              </div>
+              <div class="story-card-body">
+                <h3 class="story-card-title" data-i18n="story1Title">Artemis II Crew Prepares for Lunar Orbital Mission
+                </h3>
+                <p class="story-card-desc" data-i18n="story1Desc">Four astronauts complete high-fidelity Orion simulator
+                  tests at Johnson Space Center ahead of 10-day flight around the Moon.</p>
+                <div class="story-card-footer">
+                  <button class="interaction-btn like-btn">
+                    <svg width="14" height="14" viewBox="0 0 24 24">
+                      <path
+                        d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+                    </svg>
+                    <span>1,420</span>
+                  </button>
+                  <button class="interaction-btn share-btn" aria-label="Share">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <circle cx="18" cy="5" r="3" />
+                      <circle cx="6" cy="12" r="3" />
+                      <circle cx="18" cy="19" r="3" />
+                      <line x1="8.59" y1="13.51" x2="15.42" y2="17.49" />
+                      <line x1="15.41" y1="6.51" x2="8.59" y2="10.49" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Story Card 2 -->
+            <article class="story-card">
+              <div class="story-img-wrap">
+                <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80"
+                  alt="NASA Earth Ocean PACE Observatory" loading="lazy">
+              </div>
+              <div class="story-card-body">
+                <h3 class="story-card-title" data-i18n="story2Title">PACE Satellite Returns First Hyperspectral Ocean
+                  Images</h3>
+                <p class="story-card-desc" data-i18n="story2Desc">NASA’s newest Earth observatory delivers
+                  groundbreaking color spectra monitoring phytoplankton health and microscopic ocean life.</p>
+                <div class="story-card-footer">
+                  <button class="interaction-btn like-btn">
+                    <svg width="14" height="14" viewBox="0 0 24 24">
+                      <path
+                        d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+                    </svg>
+                    <span>984</span>
+                  </button>
+                  <button class="interaction-btn share-btn" aria-label="Share">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <circle cx="18" cy="5" r="3" />
+                      <circle cx="6" cy="12" r="3" />
+                      <circle cx="18" cy="19" r="3" />
+                      <line x1="8.59" y1="13.51" x2="15.42" y2="17.49" />
+                      <line x1="15.41" y1="6.51" x2="8.59" y2="10.49" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- BLACK FEATURED LINKS PANEL -->
+          <div class="black-links-panel">
+            <h3 class="panel-header" data-i18n="relatedArticlesHeader">NASA PRESS RELEASES</h3>
+            <ul class="panel-links-list">
+              <li class="panel-link-item">
+                <a href="#" class="panel-link">
+                  <span class="panel-plus-icon">+</span>
+                  <span data-i18n="relArticle1">NASA Selects Artemis Lunar Science Instruments for South Pole...</span>
+                </a>
+              </li>
+              <li class="panel-link-item">
+                <a href="#" class="panel-link">
+                  <span class="panel-plus-icon">+</span>
+                  <span data-i18n="relArticle2">Hubble & Webb Telescope Join Forces to Map Gravitational Lenses</span>
+                </a>
+              </li>
+              <li class="panel-link-item">
+                <a href="#" class="panel-link">
+                  <span class="panel-plus-icon">+</span>
+                  <span data-i18n="relArticle3">X-59 QuesST Supersonic Demonstrator Completes Engine Run Tests</span>
+                </a>
+              </li>
+              <li class="panel-link-item">
+                <a href="#" class="panel-link">
+                  <span class="panel-plus-icon">+</span>
+                  <span data-i18n="relArticle4">Parker Solar Probe Touches Sun's Corona at Record 430,000 MPH</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SPACIOUS MINIMAL FOOTER -->
+  <footer class="site-footer">
+    <div class="site-container">
+      <div class="footer-grid">
+        <!-- Col 1: Brand & Bio -->
+        <div class="footer-brand">
+          <a class="brand-logo" href="#">NASA CHRONICLE <span class="nasa-meatball-badge">NASA</span></a>
+          <p class="footer-desc" data-i18n="footerDesc">
+            Official editorial publication highlighting NASA human spaceflight missions, deep space astronomy, planetary
+            exploration, and aeronautics research.
+          </p>
+        </div>
+
+        <!-- Col 2: Missions -->
+        <div>
+          <h4 class="footer-col-title" data-i18n="footCol1">NASA MISSIONS</h4>
+          <ul class="footer-links">
+            <li><a href="#" data-i18n="linkAbout">Artemis Campaign</a></li>
+            <li><a href="#" data-i18n="linkPress">Webb Telescope</a></li>
+            <li><a href="#" data-i18n="linkCareers">Europa Clipper</a></li>
+            <li><a href="#" data-i18n="linkInvestor">Mars Perseverance</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Resources -->
+        <div>
+          <h4 class="footer-col-title" data-i18n="footCol2">RESOURCES</h4>
+          <ul class="footer-links">
+            <li><a href="#" data-i18n="linkReview">NASA Image Gallery</a></li>
+            <li><a href="#" data-i18n="linkLegal">FOIA & Privacy</a></li>
+            <li><a href="#" data-i18n="linkChoice">NASA TV Live</a></li>
+            <li><a href="#" data-i18n="linkHelp">Public Affairs</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Address -->
+        <div>
+          <h4 class="footer-col-title" data-i18n="footCol3">HEADQUARTERS</h4>
+          <p class="footer-desc">
+            NASA Headquarters<br>
+            300 E Street SW<br>
+            Washington, DC 20546
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span data-i18n="footerCopy">&copy; 2026 National Aeronautics and Space Administration (NASA).</span>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="NASA Facebook">f</a>
+          <a href="#" class="social-link" aria-label="NASA X / Twitter">x</a>
+          <a href="#" class="social-link" aria-label="NASA Instagram">i</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
