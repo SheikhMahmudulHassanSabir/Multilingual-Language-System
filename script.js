@@ -441,7 +441,6 @@ if (carouselTrack && carouselPrev && carouselNext) {
 const categoryItems = document.querySelectorAll(".category-item");
 categoryItems.forEach(item => {
   item.addEventListener("click", (e) => {
-    e.preventDefault();
     categoryItems.forEach(cat => cat.classList.remove("active"));
     item.classList.add("active");
   });
